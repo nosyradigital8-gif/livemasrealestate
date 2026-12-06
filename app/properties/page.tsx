@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+import { SiteFooter, SiteHeader } from "../components/SiteChrome";
+import { PropertyBrowser } from "../components/PropertyBrowser";
+export const metadata: Metadata = { title: "Properties for Sale", description: "Browse Livemas-listed houses and land in Kumasi and Greater Accra. Confirm availability and details directly with Livemas." };
+export default function PropertiesPage(){return <><SiteHeader/><main><section className="section section-cream"><div className="container"><p className="eyebrow">Livemas property catalogue</p><h1 className="catalog-title">Find a property to explore.</h1><p className="catalog-intro">Browse the properties currently represented in this preview. Listings are drawn from Livemas Properties’ published pages; always confirm availability, price and exact location directly with Livemas.</p></div></section><section className="section"><div className="container"><PropertyBrowser standalone/><p className="catalog-footnote">Some listing photos were not available for reuse in this preview. Map markers show neighbourhood areas, never exact property parcels.</p></div></section></main><SiteFooter/></>}

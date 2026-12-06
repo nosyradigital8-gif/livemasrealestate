@@ -17,3 +17,5 @@ The Old Krapa page displays the image already supplied with the repository and n
 ## Sources and provenance
 
 See [docs/SOURCES.md](docs/SOURCES.md) for official listing and company details, location sources, image notes and limitations.
+
+The catalogue includes the Old Krapa house, Sokoban–Aboabo land, the Ahenema Kokoben mansion, an uncompleted Santasi–Apire house, and land at Obeyiyie in Amasaman. These are transcribed from Livemas's public listing pages; contact Livemas to confirm whether a listing is still available. Some official listing photos could not be fetched for this preview, so those entries display a clear no-photo notice rather than stock photography. The homepage also includes a property filter, service overview, enquiry guidance, area information and FAQs. The header uses the logo without a separate text wordmark.
