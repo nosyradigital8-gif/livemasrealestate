@@ -1,3 +1,5 @@
+"use client";
+
 import { useMemo, useState } from "react";
 import { ArrowRight, BedDouble, Building2, Check, ChevronDown, Construction, Edit3, Filter, Home as HomeIcon, LandPlot, LogOut, Mail, MapPin, Menu, MessageCircle, Phone, Search, Settings, ShieldCheck, Trash2, UserRound, X } from "lucide-react";
 import { Link, Route, Switch, useLocation } from "wouter";
